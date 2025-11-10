@@ -1,2 +1,2 @@
 # Aplikasi_Laundry
-Perancangan Sistem Informasi Jasa : Aplikasi Laundry
+Tahap 1 - Perancangan Sistem Informasi Jasa : Aplikasi Laundry
