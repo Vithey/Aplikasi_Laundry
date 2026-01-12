@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>189</width>
+    <height>127</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>189</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>MENU</string>
+    </property>
+    <addaction name="actionDASHBOARD_3"/>
+    <addaction name="actionTRANSAKSI"/>
+    <addaction name="actionLAPORAN"/>
+    <addaction name="actionPENGGUNA"/>
+    <addaction name="actionPELANGGAN"/>
+    <addaction name="actionLAYANAN"/>
+    <addaction name="actionEXIT"/>
+    <addaction name="separator"/>
+   </widget>
+   <addaction name="menu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionTRANSAKSI">
+   <property name="text">
+    <string>TRANSAKSI</string>
+   </property>
+  </action>
+  <action name="actionLAPORAN">
+   <property name="text">
+    <string>LAPORAN</string>
+   </property>
+  </action>
+  <action name="actionPENGGUNA">
+   <property name="text">
+    <string>PENGGUNA</string>
+   </property>
+  </action>
+  <action name="actionEXIT">
+   <property name="text">
+    <string>EXIT</string>
+   </property>
+  </action>
+  <action name="actionDASHBOARD">
+   <property name="text">
+    <string>DASHBOARD</string>
+   </property>
+  </action>
+  <action name="actionDASHBOARD_2">
+   <property name="text">
+    <string>DASHBOARD</string>
+   </property>
+  </action>
+  <action name="actionDASHBOARD_3">
+   <property name="text">
+    <string>DASHBOARD</string>
+   </property>
+  </action>
+  <action name="actionBAYAR">
+   <property name="text">
+    <string>BAYAR</string>
+   </property>
+  </action>
+  <action name="actionLAYANAN">
+   <property name="text">
+    <string>LAYANAN</string>
+   </property>
+  </action>
+  <action name="actionPELANGGAN">
+   <property name="text">
+    <string>PELANGGAN</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
